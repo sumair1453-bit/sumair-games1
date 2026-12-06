@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sumair Games</title>
+<style>
+body {
+  background: #101827;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding: 30px;
+}
+button {
+  background: orange;
+  color: black;
+  padding: 15px 30px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<h1>🎮 Welcome to Sumair Games</h1>
+<h2>My First Game</h2>
+<p>Click the button and play!</p>
+<h1 id="score">Score: 0</h1>
+<button onclick="play()">PLAY</button>
+<script>
+let score = 0;
+function play() {
+  score++;
+  document.getElementById("score").innerText =
+  "Score: " + score;
+}
+</script>
+</body>
+</html>
